@@ -6,15 +6,13 @@ sites:
     url: https://app.cobraste.com
   - name: Cobraste API
     url: https://api.cobraste.com/status
-  - name: Cobraste Admin Portal
-    url: https://admin.cobraste.com/sign-in
 
 status-website:
   cname: status.cobraste.com
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Cobraste Status
   introTitle: "**Cobraste** service status"
-  introMessage: Live availability of the Cobraste app, API and admin portal, checked every 5 minutes.
+  introMessage: Live availability of the Cobraste app and API, checked every 5 minutes.
   navbar:
     - title: Status
       href: /
